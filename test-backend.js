@@ -90,7 +90,7 @@ async function executarTestes() {
   const isConfigurado = url && key && url.startsWith('http') && !url.includes('SEU_PROJETO');
 
   if (isConfigurado) {
-    console.log('--- Testando Conexão Online com o Supabase ---');
+    console.log('=== Testando Conexão Online com o Supabase ===');
     try {
       const inicio = Date.now();
       const resposta = await fetch(`${url}/rest/v1/alunos?select=id,nome,matricula&limit=1`, {
@@ -172,7 +172,7 @@ async function executarTestes() {
     }
 
   } else {
-    console.log('--- Modo Local / Demonstração (Credenciais da Nuvem não inseridas) ---');
+    console.log('=== Modo Local / Demonstração (Credenciais da Nuvem não inseridas) ===');
     registrar(
       'Teste 5: Modo Demonstração',
       true,

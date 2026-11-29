@@ -184,6 +184,14 @@ a {
   white-space: nowrap;
 }
 
+button.nav-link {
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+}
+
 .nav-link:hover {
   color: var(--primary-blue);
   background: rgba(26, 86, 219, 0.08);
@@ -929,6 +937,23 @@ a {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--primary-blue);
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+}
+
+button.link-view-all {
+  background: none;
+  border: none;
+  font-family: inherit;
+  cursor: pointer;
+  padding: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--primary-blue);
 }
 
 .notices-timeline {
@@ -1671,12 +1696,37 @@ a {
   text-align: center;
 }
 
+.link-recuperar {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--primary-blue);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.link-recuperar:hover {
+  text-decoration: underline;
+}
+
 .extra-link {
   font-size: 0.88rem;
   font-weight: 600;
   color: var(--primary-blue);
   display: inline-block;
   margin-bottom: 1rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.extra-link:hover {
+  text-decoration: underline;
 }
 
 .support-divider {
@@ -2442,14 +2492,22 @@ a {
   color: var(--text-muted);
 }
 
-.maintenance-footer-links a {
+.maintenance-footer-links a,
+.maintenance-footer-links button {
   color: var(--primary-blue);
   text-decoration: none;
   font-weight: 600;
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+  padding: 0;
   transition: color var(--transition-smooth);
 }
 
-.maintenance-footer-links a:hover {
+.maintenance-footer-links a:hover,
+.maintenance-footer-links button:hover {
   text-decoration: underline;
 }
 

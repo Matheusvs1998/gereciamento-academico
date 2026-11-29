@@ -4,19 +4,47 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Centro Universitário UniAteneu - Portal Acadêmico</title>
+  <meta name="description" content="Painel acadêmico oficial do Centro Universitário UniAteneu. Consulte suas disciplinas, notas de NP1 e NP2, frequências, avisos e comunicados em tempo real.">
+  <meta name="keywords" content="UniAteneu, Painel do Aluno, Portal Acadêmico, notas, disciplinas, frequências, comunicados, graduação, ADS">
+  <meta name="author" content="Centro Universitário UniAteneu">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1a56db">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="canonical" href="https://centrouniversitariouniateneu.vercel.app/painel">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Centro Universitário UniAteneu - Portal Acadêmico">
+  <meta property="og:description" content="Painel oficial do estudante: consulte notas, frequências, avisos e comunicados acadêmicos da UniAteneu em tempo real.">
+  <meta property="og:url" content="https://centrouniversitariouniateneu.vercel.app/painel">
+  <meta property="og:image" content="https://centrouniversitariouniateneu.vercel.app/assets/logo-uniateneu.png">
+  <meta property="og:site_name" content="Centro Universitário UniAteneu">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Centro Universitário UniAteneu - Portal Acadêmico">
+  <meta name="twitter:description" content="Painel oficial do estudante do Centro Universitário UniAteneu: consulte notas, frequências e comunicados.">
+  <meta name="twitter:image" content="https://centrouniversitariouniateneu.vercel.app/assets/logo-uniateneu.png">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Portal Acadêmico - Centro Universitário UniAteneu",
+    "url": "https://centrouniversitariouniateneu.vercel.app/painel",
+    "description": "Painel do estudante do Centro Universitário UniAteneu para consulta de notas, frequências e disciplinas."
+  }
+  </script>
 </head>
 <body class="pabna-style-body">
 
   <header class="pabna-navbar-wrapper">
     <div class="pabna-navbar">
       
-      <a href="painel.html" class="pabna-brand">
+      <a href="painel.html" class="pabna-brand" aria-label="Página Inicial do Painel UniAteneu">
         <div class="pabna-logo-badge">
-          <img src="assets/logo-uniateneu.png" alt="UniAteneu" class="brand-img">
+          <img src="assets/logo-uniateneu.png" alt="Logotipo oficial Centro Universitário UniAteneu" class="brand-img">
         </div>
         <div class="pabna-brand-info">
           <span class="pabna-brand-title">Centro Universitário UniAteneu</span>
@@ -30,8 +58,8 @@
         <a href="#campusSecao" class="nav-link">Sobre o Curso</a>
         <a href="#avisosSecao" class="nav-link">Avisos</a>
         <a href="#adminSecao" class="nav-link nav-link-admin" id="linkNavAdmin" style="display: none;">Coordenação</a>
-        <a href="javascript:void(0)" onclick="exibirAvisoServico('Secretaria Online')" class="nav-link">Secretaria</a>
-        <a href="javascript:void(0)" onclick="exibirAvisoServico('AVA Blackboard')" class="nav-link">AVA</a>
+        <button type="button" onclick="exibirAvisoServico('Secretaria Online')" class="nav-link" aria-label="Acessar Secretaria Online">Secretaria</button>
+        <button type="button" onclick="exibirAvisoServico('AVA Blackboard')" class="nav-link" aria-label="Acessar AVA Blackboard">AVA</button>
       </nav>
 
       <div class="pabna-nav-actions">
@@ -94,7 +122,7 @@
 
       <div class="pabna-hero-media">
         <div class="hero-image-frame">
-          <img src="assets/aluno-uniateneu.png?v=5" alt="Estudante UniAteneu Propaganda" class="pabna-student-photo">
+          <img src="assets/aluno-uniateneu.png?v=5" alt="Estudante universitário do Centro Universitário UniAteneu" class="pabna-student-photo">
         </div>
       </div>
 
@@ -159,7 +187,7 @@
         
         <div class="campus-showcase-card">
           <div class="campus-img-wrap">
-            <img src="assets/campus-uniateneu.jpg" alt="Campus UniAteneu" class="campus-photo">
+            <img src="assets/campus-uniateneu.jpg" alt="Campus do Centro Universitário UniAteneu Unidade Harmony" class="campus-photo">
             <div class="location-badge">
               <span class="loc-pin">📍</span>
               <span> UniAteneu – Unidade Harmony (Bezerra de Menezes)</span>
@@ -280,7 +308,7 @@
             </div>
             <div style="display: flex; align-items: center; gap: 0.5rem;">
               <button type="button" id="btnNovoAviso" class="btn-add-notice-pill" style="display: none;" title="Publicar novo comunicado">+ Comunicado</button>
-              <a href="javascript:void(0)" onclick="exibirNotificacao('Avisos Oficiais', 'Todos os avisos acadêmicos estão atualizados.', 'info')" class="link-view-all">Ver Todos →</a>
+              <button type="button" onclick="exibirNotificacao('Avisos Oficiais', 'Todos os avisos acadêmicos estão atualizados.', 'info')" class="link-view-all" aria-label="Ver todos os avisos acadêmicos">Ver Todos →</button>
             </div>
           </div>
 
@@ -292,7 +320,7 @@
             <div>
               <strong>Núcleo de Apoio (NAE)</strong>
               <p>Dúvidas com notas, frequências ou requerimentos?</p>
-              <a href="https://wa.me/558530030000" target="_blank" rel="noopener" class="supp-link">Falar no WhatsApp →</a>
+              <a href="https://wa.me/558530030000" target="_blank" rel="noopener noreferrer" class="supp-link" aria-label="Falar com o Núcleo de Apoio ao Estudante no WhatsApp">Falar no WhatsApp →</a>
             </div>
           </div>
         </aside>

@@ -4,10 +4,42 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Centro Universitário UniAteneu - Portal do Aluno</title>
+  <meta name="description" content="Portal oficial do estudante do Centro Universitário UniAteneu. Acesse notas, frequências, ambiente virtual AVA, financeiro e serviços acadêmicos.">
+  <meta name="keywords" content="UniAteneu, Portal do Aluno, Centro Universitário UniAteneu, notas, frequências, AVA Blackboard, acadêmico, graduação">
+  <meta name="author" content="Centro Universitário UniAteneu">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1a56db">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="canonical" href="https://centrouniversitariouniateneu.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Centro Universitário UniAteneu - Portal do Aluno">
+  <meta property="og:description" content="Portal oficial do estudante: acesse notas, frequências, financeiro e serviços acadêmicos em uma experiência rápida e moderna.">
+  <meta property="og:url" content="https://centrouniversitariouniateneu.vercel.app/">
+  <meta property="og:image" content="https://centrouniversitariouniateneu.vercel.app/assets/logo-uniateneu.png">
+  <meta property="og:site_name" content="Centro Universitário UniAteneu">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Centro Universitário UniAteneu - Portal do Aluno">
+  <meta name="twitter:description" content="Portal oficial do estudante do Centro Universitário UniAteneu.">
+  <meta name="twitter:image" content="https://centrouniversitariouniateneu.vercel.app/assets/logo-uniateneu.png">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Centro Universitário UniAteneu",
+    "url": "https://centrouniversitariouniateneu.vercel.app/",
+    "logo": "https://centrouniversitariouniateneu.vercel.app/assets/logo-uniateneu.png",
+    "sameAs": [
+      "https://uniateneu.edu.br"
+    ],
+    "description": "Portal Acadêmico oficial do Centro Universitário UniAteneu para alunos, docentes e coordenação."
+  }
+  </script>
 </head>
 <body class="login-body">
   <div class="login-wrapper">
@@ -20,7 +52,7 @@
         </div>
 
         <div class="showcase-logo">
-          <img src="assets/logo-uniateneu.png" alt="UniAteneu" class="official-logo-img">
+          <img src="assets/logo-uniateneu.png" alt="Logotipo oficial Centro Universitário UniAteneu" class="official-logo-img">
         </div>
 
         <h1 class="showcase-headline">
@@ -61,7 +93,7 @@
 
       <div class="showcase-student-wrap">
         <div class="student-glow"></div>
-        <img src="assets/aluno-uniateneu.png?v=5" alt="Rapaz Propaganda UniAteneu" class="student-propaganda-img">
+        <img src="assets/aluno-uniateneu.png?v=5" alt="Estudante universitário do Centro Universitário UniAteneu" class="student-propaganda-img">
       </div>
     </div>
 
@@ -69,7 +101,7 @@
       <div class="login-box">
 
         <div class="mobile-brand-header">
-          <img src="assets/logo-uniateneu.png" alt="UniAteneu" style="height: 32px; width: auto;">
+          <img src="assets/logo-uniateneu.png" alt="Logotipo oficial Centro Universitário UniAteneu" style="height: 32px; width: auto;">
           <div>
             <h2 class="mobile-logo-text">Mundo <strong>UniAteneu</strong></h2>
             <span class="mobile-sub">Portal do Aluno</span>
@@ -98,7 +130,7 @@
           <div class="form-group">
             <div class="label-with-link">
               <label for="senha">Senha de Acesso</label>
-              <a href="#" class="link-recuperar" id="linkEsqueciSenha">Esqueceu a senha?</a>
+              <button type="button" class="link-recuperar" id="linkEsqueciSenha" aria-label="Recuperar senha de acesso">Esqueceu a senha?</button>
             </div>
             <div class="input-wrapper">
               <span class="input-icon">🔒</span>
@@ -127,20 +159,18 @@
           <button type="button" class="extra-link btn-criar-conta-link" id="btnAbrirCadastro">
             <span>✨ Novo usuário? Criar conta no portal</span>
           </button>
-          <a href="#" class="extra-link" id="btnPrimeiroAcesso">
+          <button type="button" class="extra-link" id="btnPrimeiroAcesso" aria-label="Instruções de primeiro acesso">
             <span>ℹ️ Instruções de primeiro acesso</span>
-          </a>
+          </button>
           <div class="support-divider"></div>
           <div class="support-contact">
             <span>Dúvidas no acesso?</span>
-            <a href="https://wa.me/558530030000" target="_blank" rel="noopener">Falar com o Suporte UniAteneu (WhatsApp)</a>
+            <a href="https://wa.me/558530030000" target="_blank" rel="noopener noreferrer" aria-label="Falar com o Suporte UniAteneu no WhatsApp">Falar com o Suporte UniAteneu (WhatsApp)</a>
           </div>
         </div>
 
       </div>
     </div>
-
-  </div>
 
   </div>
 
