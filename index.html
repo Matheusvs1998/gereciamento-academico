@@ -42,7 +42,7 @@
   </script>
 </head>
 <body class="login-body">
-  <div class="login-wrapper">
+  <main class="login-wrapper" id="conteudoPrincipal">
 
     <div class="login-showcase">
       <div class="showcase-content">
@@ -172,16 +172,16 @@
       </div>
     </div>
 
-  </div>
+  </main>
 
-  <div id="modalCadastro" class="modal" style="display: none;" role="dialog" aria-modal="true">
+  <div id="modalCadastro" class="modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="modalCadastroTitulo">
     <div class="modal-content">
       <div class="modal-header">
         <div>
           <h4 id="modalCadastroTitulo">Novo Cadastro de Aluno</h4>
           <span class="modal-sub">Crie seu acesso imediato ao Portal Acadêmico UniAteneu</span>
         </div>
-        <button type="button" id="btnFecharModalCadastro" class="btn-fechar">&times;</button>
+        <button type="button" id="btnFecharModalCadastro" class="btn-fechar" aria-label="Fechar modal de cadastro">&times;</button>
       </div>
 
       <div class="approval-notice-card" style="background: rgba(26, 86, 219, 0.08); border-color: rgba(26, 86, 219, 0.25);">
@@ -222,11 +222,11 @@
     </div>
   </div>
 
-  <div id="modalAvisoLogin" class="modal" style="display: none;" role="dialog">
+  <div id="modalAvisoLogin" class="modal" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="modalAvisoTitulo">
     <div class="modal-content">
       <div class="modal-header">
         <h4 id="modalAvisoTitulo">Ajuda de Acesso</h4>
-        <button id="btnFecharModalAviso" class="btn-fechar">&times;</button>
+        <button id="btnFecharModalAviso" class="btn-fechar" aria-label="Fechar aviso de acesso">&times;</button>
       </div>
       <p id="modalAvisoTexto" style="color: var(--text-muted); line-height: 1.6;"></p>
       <div class="modal-actions">
