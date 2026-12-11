@@ -20,6 +20,7 @@ Aplicação web de gerenciamento acadêmico desenvolvida para o **Centro Univers
 - [Testes e Diagnóstico do Backend](#testes-e-diagnóstico-do-backend)
 - [Deploy na Vercel](#deploy-na-vercel)
 - [SEO, Acessibilidade e Navegação Agêntica](#seo-acessibilidade-e-navegação-agêntica)
+- [Créditos](#créditos)
 
 ---
 
@@ -262,3 +263,11 @@ Para publicar em outra conta Vercel, basta importar o repositório e configurar 
 - **SEO:** Meta tags (`description`, `keywords`, `author`, `robots`), `<link rel="canonical">`, OpenGraph, Twitter Cards, dados estruturados JSON-LD (`EducationalOrganization` e `WebPage`), além de `robots.txt` e `sitemap.xml`.
 - **Acessibilidade:** Uso de landmark semântico `<main>`, atributos `aria-label` e `role="dialog"`, elementos nativos `<button>` para ações em vez de âncoras vazias, áreas de toque ampliadas para dispositivos móveis e paletas de cores ajustadas para conformidade de contraste **WCAG AA**.
 - **Navegação Agêntica (WebMCP):** Disponibilização de `/llms.txt`, `/.well-known/ai-catalog.json` (e `/ai-catalog.json`), além de registro da ferramenta `consultar_status_academico` via `navigator.modelContext.registerTool` em `script.js`.
+
+---
+
+## Créditos
+
+- **Desenvolvido por:** Matheus Vasconcelos
+- **Testado por:** Matheus Vasconcelos, Pherdinnan, Alessandro e Guilherme.
+
