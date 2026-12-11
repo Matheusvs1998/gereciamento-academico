@@ -1,0 +1,23 @@
+{
+  "specVersion": "1.0",
+  "name": "Centro Universitário UniAteneu",
+  "description": "Portal Acadêmico e Sistema de Gerenciamento do Centro Universitário UniAteneu",
+  "homepage": "https://centrouniversitariouniateneu.vercel.app",
+  "entries": [
+    {
+      "identifier": "urn:air:uniateneu:portal",
+      "type": "text/html",
+      "url": "https://centrouniversitariouniateneu.vercel.app/"
+    },
+    {
+      "identifier": "urn:air:uniateneu:painel",
+      "type": "text/html",
+      "url": "https://centrouniversitariouniateneu.vercel.app/painel"
+    },
+    {
+      "identifier": "urn:air:uniateneu:llmstxt",
+      "type": "text/markdown",
+      "url": "https://centrouniversitariouniateneu.vercel.app/llms.txt"
+    }
+  ]
+}

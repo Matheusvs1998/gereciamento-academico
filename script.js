@@ -1317,3 +1317,19 @@ function exibirNotificacao(titulo, mensagem, tipo = "info", duracao = 4500) {
 }
 
 window.exibirNotificacao = exibirNotificacao;
+
+if (typeof navigator !== "undefined" && navigator.modelContext && typeof navigator.modelContext.registerTool === "function") {
+  try {
+    navigator.modelContext.registerTool({
+      name: "consultar_status_academico",
+      description: "Consulta o status institucional e as disciplinas do portal academico UniAteneu",
+      inputSchema: {
+        type: "object",
+        properties: {}
+      },
+      handler: async () => {
+        return { status: "ativo", instituicao: "Centro Universitário UniAteneu", url: "https://centrouniversitariouniateneu.vercel.app" };
+      }
+    });
+  } catch (err) {}
+}

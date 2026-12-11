@@ -1,0 +1,13 @@
+# Centro Universitário UniAteneu
+
+> Portal oficial do estudante e sistema de gerenciamento acadêmico do Centro Universitário UniAteneu.
+
+## Links do Sistema
+- [Portal do Aluno](https://centrouniversitariouniateneu.vercel.app/): Página principal para login institucional de alunos, docentes e coordenação.
+- [Painel Acadêmico](https://centrouniversitariouniateneu.vercel.app/painel): Visualização de disciplinas, boletim de notas (NP1 e NP2), faltas e avisos da coordenação.
+- [Catálogo de IA](https://centrouniversitariouniateneu.vercel.app/.well-known/ai-catalog.json): Manifesto de recursos e serviços para agentes de IA.
+
+## Recursos e Funcionalidades
+- Notas e frequências dos discentes em tempo real.
+- Quadro de comunicados acadêmicos e avisos institucionais.
+- Gestão institucional e coordenação do curso de Análise e Desenvolvimento de Sistemas.
